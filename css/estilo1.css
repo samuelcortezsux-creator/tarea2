@@ -1,0 +1,30 @@
+*{
+    padding: 5px;
+    margin: 5px;
+    border: 0px;
+}
+body{
+    background-color: aqua;
+}
+header{
+    background-color: bisque;
+    width: auto;
+    height: 50px;
+}
+nav{
+    background-color: rgb(255, 255, 169);
+}
+section{
+    background-color: antiquewhite;
+    width: auto;
+    height: 200px;
+}
+aside{
+    background-color: rgb(231, 204, 168);
+}
+footer{
+    background-color: mediumspringgreen;
+    width: auto;
+    height: 50px;
+    
+}
